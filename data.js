@@ -17,8 +17,8 @@ const SCHEDULE_DATA = {
         {
           "time": "08.30-09.00",
           "subject": "«Разговор о важном»",
-          "teacher": "—",
-          "room": "—"
+          "teacher": "Удалова О.Н",
+          "room": "46.2"
         },
         {
           "time": "09.00-10.30",
@@ -89,8 +89,8 @@ const SCHEDULE_DATA = {
         {
           "time": "14.20-15.05",
           "subject": "Классный час",
-          "teacher": "—",
-          "room": "—"
+          "teacher": "Удалова О.Н",
+          "room": "46.2"
         }
       ]
     },
