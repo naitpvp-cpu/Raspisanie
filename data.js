@@ -9,7 +9,7 @@ const SCHEDULE_DATA = {
       "date": "14.12.2026",
       "lessons": [
         {
-          "time": "08.20-09.00",
+          "time": "08.20-08.20",
           "subject": "Линейка",
           "teacher": "Удалова О.Н.",
           "room": "46.2"
