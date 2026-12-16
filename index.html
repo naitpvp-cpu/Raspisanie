@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Расписание Э-250921</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="header-info">
+                <span class="badge">Группа Э-250921</span>
+                <h1>Расписание занятий</h1>
+                <p id="period-title" class="subtitle">Загрузка расписания...</p>
+            </div>
+            
+            <div class="admin-controls hidden" id="admin-controls">
+                <label for="datajs-upload" class="upload-btn">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                        <polyline points="17 8 12 3 7 8"></polyline>
+                        <line x1="12" y1="3" x2="12" y2="15"></line>
+                    </svg>
+                    <span>Опубликовать data.js для всех</span>
+                </label>
+                <input type="file" id="datajs-upload" accept=".js,application/javascript,text/javascript" hidden>
+
+                <button id="paste-code-btn" class="paste-btn">
+                    <span>Вставить кодом</span>
+                </button>
+
+                <button id="token-settings-btn" class="settings-btn" title="Настроить токен GitHub">
+                    <span>Токен GitHub</span>
+                </button>
+            </div>
+        </header>
+
+        <div id="paste-modal" class="paste-box hidden">
+            <p class="paste-label">Вставьте содержимое нового файла <strong>data.js</strong> — оно сразу отправится на GitHub для всей группы:</p>
+            <textarea id="paste-textarea" placeholder="const SCHEDULE_DATA = { ... };"></textarea>
+            <div class="paste-actions">
+                <button id="apply-paste-btn" class="upload-btn">Опубликовать для всех</button>
+                <button id="cancel-paste-btn" class="reset-btn">Отмена</button>
+            </div>
+        </div>
+
+        <div id="status-message" class="status-message hidden"></div>
+
+        <div class="day-filters" id="day-filters">
+            <button class="filter-btn active" data-day="all">Вся неделя</button>
+            <button class="filter-btn" data-day="0">Пн</button>
+            <button class="filter-btn" data-day="1">Вт</button>
+            <button class="filter-btn" data-day="2">Ср</button>
+            <button class="filter-btn" data-day="3">Чт</button>
+            <button class="filter-btn" data-day="4">Пт</button>
+            <button class="filter-btn" data-day="5">Сб</button>
+        </div>
+
+        <main id="schedule-grid" class="schedule-grid"></main>
+        
+        <footer class="footer">
+            <button id="admin-toggle-btn" class="admin-link">Управление расписанием</button>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
