@@ -1,3 +1,4 @@
+// Расписание группы Э-250921 (14.12.2026 - 19.12.2026)
 const SCHEDULE_DATA = {
   "group": "Э-250921",
   "updatedAt": "16.12.2026",
@@ -167,3 +168,4 @@ const SCHEDULE_DATA = {
     }
   ]
 };
+window.SCHEDULE_DATA = SCHEDULE_DATA;
