@@ -1,0 +1,1 @@
+const FOOTER_LINKS = [];
