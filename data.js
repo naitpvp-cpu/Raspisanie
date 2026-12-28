@@ -1,7 +1,7 @@
 // Автоматически сгенерировано конструктором Э-250921 (Мульти-недели)
 window.SCHEDULE_DATA = {
   "group": "Э-250921",
-  "updatedAt": "2026-12-18T01:56:51.015Z",
+  "updatedAt": "2026-12-28T09:09:14.209Z",
   "currentWeekId": "2026-12-28",
   "weeks": [
     {
@@ -183,7 +183,7 @@ window.SCHEDULE_DATA = {
     {
       "id": "2026-12-28",
       "monday": "2026-12-28",
-      "title": "Неделя 28.12.2026 – 02.01.2027 (учебные дни 28.12 – 30.12)",
+      "title": "РАСПИСАНИЕ УЧЕБНЫХ ЗАНЯТИЙ с 28.12.2026 по 02.01.2027",
       "group": "Э-250921",
       "days": [
         {
@@ -283,24 +283,45 @@ window.SCHEDULE_DATA = {
           "key": "thu",
           "name": "Четверг",
           "date": "31.12.2026",
-          "lessons": []
+          "lessons": [
+            {
+              "time": "",
+              "subject": "Каникулы",
+              "teacher": "",
+              "room": ""
+            }
+          ]
         },
         {
           "key": "fri",
           "name": "Пятница",
           "date": "01.01.2027",
-          "lessons": []
+          "lessons": [
+            {
+              "time": "",
+              "subject": "Каникулы",
+              "teacher": "",
+              "room": ""
+            }
+          ]
         },
         {
           "key": "sat",
           "name": "Суббота",
           "date": "02.01.2027",
-          "lessons": []
+          "lessons": [
+            {
+              "time": "",
+              "subject": "Каникулы",
+              "teacher": "",
+              "room": ""
+            }
+          ]
         }
       ]
     }
   ],
-  "title": "Неделя 28.12.2026 – 02.01.2027 (учебные дни 28.12 – 30.12)",
+  "title": "РАСПИСАНИЕ УЧЕБНЫХ ЗАНЯТИЙ с 28.12.2026 по 02.01.2027",
   "monday": "2026-12-28",
   "days": [
     {
@@ -400,19 +421,40 @@ window.SCHEDULE_DATA = {
       "key": "thu",
       "name": "Четверг",
       "date": "31.12.2026",
-      "lessons": []
+      "lessons": [
+        {
+          "time": "",
+          "subject": "Каникулы",
+          "teacher": "",
+          "room": ""
+        }
+      ]
     },
     {
       "key": "fri",
       "name": "Пятница",
       "date": "01.01.2027",
-      "lessons": []
+      "lessons": [
+        {
+          "time": "",
+          "subject": "Каникулы",
+          "teacher": "",
+          "room": ""
+        }
+      ]
     },
     {
       "key": "sat",
       "name": "Суббота",
       "date": "02.01.2027",
-      "lessons": []
+      "lessons": [
+        {
+          "time": "",
+          "subject": "Каникулы",
+          "teacher": "",
+          "room": ""
+        }
+      ]
     }
   ]
 };
