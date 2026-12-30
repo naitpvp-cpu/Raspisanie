@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Расписание Э-250921</title>
+    <link rel="stylesheet" href="style.css?v=10">
+</head>
+<body>
+    <div class="bg-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <div class="container">
+        <header class="header glass">
+            <div class="header-main">
+                <div class="badges-row">
+                    <span class="badge">Группа Э-250921</span>
+                    <span id="today-badge" class="badge badge-today">Сегодня: ...</span>
+                </div>
+                <h1>Расписание занятий</h1>
+                <p id="period-title" class="subtitle">Загрузка расписания...</p>
+            </div>
+
+            <div class="header-side">
+                <div class="clock-box">
+                    <div class="clock-top">
+                        <span id="live-clock" class="live-clock">--:--:--</span>
+                        <button type="button" id="theme-toggle" class="icon-btn" title="Сменить тему">🌓</button>
+                    </div>
+                    <div id="bell-status" class="bell-status">Проверка звонков...</div>
+                    <div id="current-lesson-info" class="current-lesson-info"></div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Скрытая панель администратора -->
+        <section id="admin-panel" class="admin-panel glass hidden">
+            <div class="admin-bar">
+                <span class="admin-label">Режим администратора</span>
+                <div class="admin-actions">
+                    <label class="btn btn-success">
+                        <span>Добавить неделю (data.js)</span>
+                        <input type="file" id="upload-datajs-input" accept=".js,.json,text/javascript,application/json" hidden>
+                    </label>
+                    <button type="button" id="btn-paste-code" class="btn btn-primary">Вставить кодом</button>
+                    <button type="button" id="btn-manage-weeks" class="btn btn-purple">Управление неделями</button>
+                    <button type="button" id="btn-gh-settings" class="btn btn-dark">Токен GitHub</button>
+                    <button type="button" id="btn-logout-admin" class="btn btn-outline">Выйти</button>
+                </div>
+            </div>
+
+            <!-- Форма настройки GitHub -->
+            <div id="gh-form-box" class="sub-box hidden">
+                <div class="form-row">
+                    <input type="text" id="gh-repo-input" placeholder="Репозиторий (логин/название)">
+                    <input type="text" id="gh-branch-input" value="main" placeholder="Ветка">
+                    <input type="password" id="gh-token-input" placeholder="GitHub Token (Contents: Read & Write)">
+                    <button type="button" id="btn-save-gh" class="btn btn-success">Сохранить</button>
+                </div>
+            </div>
+
+            <!-- Форма вставки кодом -->
+            <div id="code-form-box" class="sub-box hidden">
+                <textarea id="paste-code-area" rows="4" placeholder="Вставьте код из конструктора (window.SCHEDULE_DATA = { ... };)"></textarea>
+                <div class="form-row" style="margin-top: 8px;">
+                    <button type="button" id="btn-apply-code" class="btn btn-success">Опубликовать на сайт</button>
+                    <button type="button" id="btn-close-code" class="btn btn-outline">Отмена</button>
+                </div>
+            </div>
+
+            <!-- Окно управления неделями -->
+            <div id="weeks-manager-box" class="sub-box hidden">
+                <div class="weeks-manager-head">
+                    <strong>Управление неделями на сайте</strong>
+                    <button type="button" id="btn-delete-selected-weeks" class="btn btn-danger btn-sm">Удалить выбранные недели</button>
+                </div>
+                <div id="weeks-manager-list" class="weeks-manager-list"></div>
+            </div>
+        </section>
+
+        <div id="status-message" class="status-message hidden"></div>
+
+        <!-- Переключатель недель -->
+        <div id="week-tabs" class="week-tabs hidden"></div>
+
+        <!-- Фильтры дней недели -->
+        <div class="day-filters" id="day-filters">
+            <button type="button" class="filter-btn active" data-day="all">Вся неделя</button>
+            <button type="button" class="filter-btn" data-day="0">Пн</button>
+            <button type="button" class="filter-btn" data-day="1">Вт</button>
+            <button type="button" class="filter-btn" data-day="2">Ср</button>
+            <button type="button" class="filter-btn" data-day="3">Чт</button>
+            <button type="button" class="filter-btn" data-day="4">Пт</button>
+            <button type="button" class="filter-btn" data-day="5">Сб</button>
+        </div>
+
+        <main id="schedule-grid" class="schedule-grid">
+            <div class="empty-state glass">
+                <p>Загрузка расписания...</p>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <button type="button" id="admin-login-trigger" class="footer-link">Управление расписанием</button>
+            <div id="admin-login-box" class="login-box glass hidden">
+                <input type="password" id="admin-pass-input" placeholder="Код доступа">
+                <button type="button" id="btn-submit-login" class="btn btn-primary btn-sm">Войти</button>
+            </div>
+        </footer>
+    </div>
+
+    <script src="data.js?v=10"></script>
+    <script src="script.js?v=10"></script>
+</body>
+</html>
